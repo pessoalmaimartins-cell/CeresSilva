@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/convite",
+      "destination": "https://script.google.com/macros/s/AKfycbw2axPxHz1xmHn9EO1K75qBuDbXygnjj6ydwvRfPWlcv3F3v-aEgDcXjKz50YV4RXAQ0Q/exec",
+      "permanent": false
+    }
+  ]
+}
